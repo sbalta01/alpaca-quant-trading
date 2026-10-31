@@ -272,3 +272,26 @@ Order submissions (fills not yet confirmed):
 - SELL $351.64 CRWD  [id=892ff12d-b4e2-4551-beb0-29b93ad61bdd; status=accepted; filled_qty=0; avg_fill_price=None]
 Statuses above are at submission time; queued orders are not confirmed fills.
 
+Weekly rebalance | 2026-10-31 | prices 2026-10-30
+Equity: $98,724.53
+Invested exposure: 61.4% -> 61.6% target (+0.2 percentage points)
+Implied cash at target: 38.4%
+
+Market trend: SPY $755.72, +4.1% vs 200-day average ($725.98); above/at trend threshold.
+
+Sleeve exposures (% of account equity):
+- momentum: 21.2% -> 21.4% target (+0.2 percentage points)
+  Basket volatility at full investment (annualized): 21d 58.7%, 63d 48.0% vs 20.0% target; using 21-day estimate, above target; reduced exposure.
+  trend gate not reducing exposure (x1.00); model sleeve exposure 34.1%, after trade band 35.6%.
+- diversifier: 40.2% -> 40.2% target (-0.0 percentage points)
+  Basket volatility at full investment (annualized): 21d 2.5%, 63d 3.7% vs 10.0% target; using 63-day estimate, within target; no volatility reduction.
+  trend gate not applied; model sleeve exposure 100.0%, after trade band 100.6%.
+
+Order submissions (fills not yet confirmed):
+- SELL ALL AMD  [id=be36e3b3-06ef-4fb9-8bfe-d596e4f121c1; status=accepted; filled_qty=0; avg_fill_price=None]
+- SELL $343.6 HPE  [id=832bbfcf-1697-4891-bd1f-c1cb043bae49; status=accepted; filled_qty=0; avg_fill_price=None]
+- BUY  $2440.18 ILMN  [id=452304f9-d49c-4d8f-b01e-24af4a921555; status=accepted; filled_qty=0; avg_fill_price=None]
+- BUY  $399.46 MU  [id=7e7bc896-3c2b-4b94-aeb2-36c1dbf5ad45; status=accepted; filled_qty=0; avg_fill_price=None]
+- BUY  $357.69 SNDK  [id=666463fe-3840-473f-afde-24954c39019f; status=accepted; filled_qty=0; avg_fill_price=None]
+Statuses above are at submission time; queued orders are not confirmed fills.
+
