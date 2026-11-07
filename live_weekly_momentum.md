@@ -295,3 +295,29 @@ Order submissions (fills not yet confirmed):
 - BUY  $357.69 SNDK  [id=666463fe-3840-473f-afde-24954c39019f; status=accepted; filled_qty=0; avg_fill_price=None]
 Statuses above are at submission time; queued orders are not confirmed fills.
 
+Weekly rebalance | 2026-11-07 | prices 2026-11-06
+Equity: $93,857.75
+Invested exposure: 59.6% -> 55.4% target (-4.1 percentage points)
+Implied cash at target: 44.6%
+
+Market trend: SPY $735.29, +1.1% vs 200-day average ($727.65); above/at trend threshold.
+
+Sleeve exposures (% of account equity):
+- momentum: 17.7% -> 15.6% target (-2.1 percentage points)
+  Basket volatility at full investment (annualized): 21d 80.2%, 63d 57.2% vs 20.0% target; using 21-day estimate, above target; reduced exposure.
+  trend gate not reducing exposure (x1.00); model sleeve exposure 24.9%, after trade band 26.0%.
+- diversifier: 41.9% -> 39.8% target (-2.0 percentage points)
+  Basket volatility at full investment (annualized): 21d 5.0%, 63d 4.1% vs 10.0% target; using 21-day estimate, within target; no volatility reduction.
+  trend gate not applied; model sleeve exposure 100.0%, after trade band 99.6%.
+
+Order submissions (fills not yet confirmed):
+- SELL ALL STX  [id=247698cb-ddc8-41f3-8cc8-9680543c7434; status=accepted; filled_qty=0; avg_fill_price=None]
+- SELL $975.22 UUP  [id=91fe8d54-592f-4d23-95c1-ab0983902949; status=accepted; filled_qty=0; avg_fill_price=None]
+- SELL $917.61 SHY  [id=d87b4cd9-44ad-4b93-a7b5-9e18405bc14c; status=accepted; filled_qty=0; avg_fill_price=None]
+- SELL $441.71 CRWD  [id=bfe148a7-a781-4cc4-8bf8-01c0a3e98e68; status=accepted; filled_qty=0; avg_fill_price=None]
+- SELL $405.96 ILMN  [id=59567498-ea4f-4c2d-88e0-4ab13c7a5609; status=accepted; filled_qty=0; avg_fill_price=None]
+- SELL $393.05 MU  [id=8bda5fb0-904d-40f5-8a18-0a1b0ca1c3a5; status=accepted; filled_qty=0; avg_fill_price=None]
+- SELL $366.56 MRNA  [id=d8ea9397-1d9c-4bab-8e5f-9d90fdebef10; status=accepted; filled_qty=0; avg_fill_price=None]
+- BUY  $1390.88 OKTA  [id=7fceae58-3ac7-431b-a4fe-2cb7131c7fcf; status=accepted; filled_qty=0; avg_fill_price=None]
+Statuses above are at submission time; queued orders are not confirmed fills.
+
