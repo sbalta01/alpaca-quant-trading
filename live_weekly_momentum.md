@@ -321,3 +321,29 @@ Order submissions (fills not yet confirmed):
 - BUY  $1390.88 OKTA  [id=7fceae58-3ac7-431b-a4fe-2cb7131c7fcf; status=accepted; filled_qty=0; avg_fill_price=None]
 Statuses above are at submission time; queued orders are not confirmed fills.
 
+Weekly rebalance | 2026-11-14 | prices 2026-11-13
+Equity: $94,759.02
+Invested exposure: 55.8% -> 56.2% target (+0.4 percentage points)
+Implied cash at target: 43.8%
+
+Market trend: SPY $754.37, +3.4% vs 200-day average ($729.32); above/at trend threshold.
+
+Sleeve exposures (% of account equity):
+- momentum: 16.4% -> 16.1% target (-0.3 percentage points)
+  Basket volatility at full investment (annualized): 21d 77.0%, 63d 52.4% vs 20.0% target; using 21-day estimate, above target; reduced exposure.
+  trend gate not reducing exposure (x1.00); model sleeve exposure 26.0%, after trade band 26.9%.
+- diversifier: 39.4% -> 40.0% target (+0.7 percentage points)
+  Basket volatility at full investment (annualized): 21d 5.1%, 63d 4.2% vs 10.0% target; using 21-day estimate, within target; no volatility reduction.
+  trend gate not applied; model sleeve exposure 100.0%, after trade band 100.1%.
+
+Order submissions (fills not yet confirmed):
+- SELL ALL CRWD  [id=99ec5ed5-5c21-4b64-b216-6b46d9952169; status=accepted; filled_qty=0; avg_fill_price=None]
+- SELL $427.76 HPE  [id=3e14a97a-939c-4648-8d24-ef3a12d6389f; status=accepted; filled_qty=0; avg_fill_price=None]
+- SELL $389.81 MU  [id=e752d74b-03d1-4e42-a271-52f5720643e1; status=accepted; filled_qty=0; avg_fill_price=None]
+- SELL $361.16 DELL  [id=63a7e43c-c2ec-4b94-a187-b9fc7c1f606a; status=accepted; filled_qty=0; avg_fill_price=None]
+- SELL $285.84 MRVL  [id=bf5a7751-f4f0-4155-b91c-ed78b9aa64fc; status=accepted; filled_qty=0; avg_fill_price=None]
+- BUY  $2906.61 MPC  [id=45d2b368-ce1e-4f51-acd8-d9d7edef4409; status=accepted; filled_qty=0; avg_fill_price=None]
+- BUY  $391.53 DBC  [id=b42edc58-d2fc-4d1c-8efb-74a4ec9a7c45; status=accepted; filled_qty=0; avg_fill_price=None]
+- BUY  $228.54 SHY  [id=2c8ee128-9850-474e-aa2b-a40fab31507e; status=accepted; filled_qty=0; avg_fill_price=None]
+Statuses above are at submission time; queued orders are not confirmed fills.
+
