@@ -347,3 +347,33 @@ Order submissions (fills not yet confirmed):
 - BUY  $228.54 SHY  [id=2c8ee128-9850-474e-aa2b-a40fab31507e; status=accepted; filled_qty=0; avg_fill_price=None]
 Statuses above are at submission time; queued orders are not confirmed fills.
 
+Weekly rebalance | 2026-11-21 | prices 2026-11-20
+Equity: $91,228.26
+Invested exposure: 54.5% -> 47.0% target (-7.5 percentage points)
+Implied cash at target: 53.0%
+
+Market trend: SPY $689.81, -5.5% vs 200-day average ($730.29); below trend threshold.
+
+Sleeve exposures (% of account equity):
+- momentum: 13.2% -> 7.1% target (-6.1 percentage points)
+  Basket volatility at full investment (annualized): 21d 65.6%, 63d 47.4% vs 20.0% target; using 21-day estimate, above target; reduced exposure.
+  trend gate reducing exposure (x0.40); model sleeve exposure 12.2%, after trade band 11.8%.
+- diversifier: 41.4% -> 39.9% target (-1.4 percentage points)
+  Basket volatility at full investment (annualized): 21d 5.1%, 63d 4.2% vs 10.0% target; using 21-day estimate, within target; no volatility reduction.
+  trend gate not applied; model sleeve exposure 100.0%, after trade band 99.8%.
+
+Order submissions (fills not yet confirmed):
+- SELL $1493.05 MPC  [id=2f3f377b-cd5a-4980-aac7-d4b8dc1ef113; status=accepted; filled_qty=0; avg_fill_price=None]
+- SELL $1053.93 OKTA  [id=a0e55148-16d4-4e3e-96f4-a9e4ce377999; status=accepted; filled_qty=0; avg_fill_price=None]
+- SELL ALL LITE  [id=39a008a7-a507-4351-83a3-ee9b48bbad10; status=accepted; filled_qty=0; avg_fill_price=None]
+- SELL $934.6 ILMN  [id=732f5f83-f2ee-489a-9c42-2432fc855000; status=accepted; filled_qty=0; avg_fill_price=None]
+- SELL $720.02 HPE  [id=bcbbe3d8-f7dc-46a0-b0ee-1feaa56faa52; status=accepted; filled_qty=0; avg_fill_price=None]
+- SELL $669.57 UUP  [id=d242710f-61f0-4f86-a8bd-c79671d7d8ae; status=accepted; filled_qty=0; avg_fill_price=None]
+- SELL $646.55 SHY  [id=b0eadd06-1b65-4993-bad2-ec730c026466; status=accepted; filled_qty=0; avg_fill_price=None]
+- SELL $629.23 MU  [id=3d343654-b749-45e0-8929-b7b94cc7c63a; status=accepted; filled_qty=0; avg_fill_price=None]
+- SELL $554.94 DELL  [id=a633747e-98ae-4fff-86f9-0c31654dd973; status=accepted; filled_qty=0; avg_fill_price=None]
+- SELL $488.22 MRVL  [id=18102c0f-af7d-4865-aa3d-982248362fbb; status=accepted; filled_qty=0; avg_fill_price=None]
+- BUY  $975.84 CRL  [id=bf349ad4-49b9-472b-93a1-bada15673aae; status=accepted; filled_qty=0; avg_fill_price=None]
+- BUY  $395.43 SNDK  [id=7b8d826d-0bd3-4163-89cd-a0b275ca15fd; status=accepted; filled_qty=0; avg_fill_price=None]
+Statuses above are at submission time; queued orders are not confirmed fills.
+
