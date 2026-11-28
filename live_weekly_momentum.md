@@ -377,3 +377,24 @@ Order submissions (fills not yet confirmed):
 - BUY  $395.43 SNDK  [id=7b8d826d-0bd3-4163-89cd-a0b275ca15fd; status=accepted; filled_qty=0; avg_fill_price=None]
 Statuses above are at submission time; queued orders are not confirmed fills.
 
+Weekly rebalance | 2026-11-28 | prices 2026-11-27
+Equity: $92,471.11
+Invested exposure: 47.5% -> 47.0% target (-0.4 percentage points)
+Implied cash at target: 53.0%
+
+Market trend: SPY $728.32, -0.4% vs 200-day average ($730.98); below trend threshold.
+
+Sleeve exposures (% of account equity):
+- momentum: 8.0% -> 7.3% target (-0.7 percentage points)
+  Basket volatility at full investment (annualized): 21d 72.9%, 63d 50.5% vs 20.0% target; using 21-day estimate, above target; reduced exposure.
+  trend gate reducing exposure (x0.40); model sleeve exposure 11.0%, after trade band 12.2%.
+- diversifier: 39.5% -> 39.7% target (+0.2 percentage points)
+  Basket volatility at full investment (annualized): 21d 5.1%, 63d 4.2% vs 10.0% target; using 21-day estimate, within target; no volatility reduction.
+  trend gate not applied; model sleeve exposure 100.0%, after trade band 99.3%.
+
+Order submissions (fills not yet confirmed):
+- SELL $330.94 DELL  [id=11cdbb8e-6c0f-438e-ac4a-956fc46302a7; status=accepted; filled_qty=0; avg_fill_price=None]
+- SELL $279.74 MU  [id=6f1bf83d-417e-408e-931c-e0556930f541; status=accepted; filled_qty=0; avg_fill_price=None]
+- BUY  $197.86 SHY  [id=c6dd50dc-96ae-4710-ab08-524673de7b6f; status=accepted; filled_qty=0; avg_fill_price=None]
+Statuses above are at submission time; queued orders are not confirmed fills.
+
