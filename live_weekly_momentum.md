@@ -398,3 +398,30 @@ Order submissions (fills not yet confirmed):
 - BUY  $197.86 SHY  [id=c6dd50dc-96ae-4710-ab08-524673de7b6f; status=accepted; filled_qty=0; avg_fill_price=None]
 Statuses above are at submission time; queued orders are not confirmed fills.
 
+Weekly rebalance | 2026-12-05 | prices 2026-12-04
+Equity: $94,351.93
+Invested exposure: 48.1% -> 49.7% target (+1.6 percentage points)
+Implied cash at target: 50.3%
+
+Market trend: SPY $728.08, -0.6% vs 200-day average ($732.42); below trend threshold.
+
+Sleeve exposures (% of account equity):
+- momentum: 9.0% -> 9.7% target (+0.7 percentage points)
+  Basket volatility at full investment (annualized): 21d 47.2%, 63d 35.9% vs 20.0% target; using 21-day estimate, above target; reduced exposure.
+  trend gate reducing exposure (x0.40); model sleeve exposure 17.0%, after trade band 16.2%.
+- diversifier: 39.1% -> 40.0% target (+0.9 percentage points)
+  Basket volatility at full investment (annualized): 21d 3.8%, 63d 4.1% vs 10.0% target; using 63-day estimate, within target; no volatility reduction.
+  trend gate not applied; model sleeve exposure 100.0%, after trade band 100.0%.
+
+Order submissions (fills not yet confirmed):
+- SELL $1200.57 SNDK  [id=402e5c27-9fb7-4630-b093-f7e2d27682c8; status=accepted; filled_qty=0; avg_fill_price=None]
+- SELL ALL HPE  [id=d22cf61f-e334-435d-965c-703088a8184f; status=accepted; filled_qty=0; avg_fill_price=None]
+- SELL ALL MRVL  [id=21777c59-3665-4126-9e7b-8108a87a9c71; status=accepted; filled_qty=0; avg_fill_price=None]
+- BUY  $1836.0 VEEV  [id=1a6733ba-9731-4bbe-aed1-e2ee2141f16b; status=accepted; filled_qty=0; avg_fill_price=None]
+- BUY  $1286.83 VLO  [id=690466a6-bf10-4941-b6c9-5e8ab9540cab; status=accepted; filled_qty=0; avg_fill_price=None]
+- BUY  $369.79 SHY  [id=7a6f485e-fe88-4aab-b633-789114c1a44a; status=accepted; filled_qty=0; avg_fill_price=None]
+- BUY  $311.7 MRNA  [id=aa9355ae-8106-482e-8cc4-2e50c692c9d3; status=accepted; filled_qty=0; avg_fill_price=None]
+- BUY  $305.45 UUP  [id=a15dd835-dbd6-4a08-859f-f165ce20378a; status=accepted; filled_qty=0; avg_fill_price=None]
+- BUY  $216.5 DBC  [id=9c504857-0213-40c0-9c0a-0282918ec9fe; status=accepted; filled_qty=0; avg_fill_price=None]
+Statuses above are at submission time; queued orders are not confirmed fills.
+
