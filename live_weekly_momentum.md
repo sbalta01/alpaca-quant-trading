@@ -425,3 +425,6 @@ Order submissions (fills not yet confirmed):
 - BUY  $216.5 DBC  [id=9c504857-0213-40c0-9c0a-0282918ec9fe; status=accepted; filled_qty=0; avg_fill_price=None]
 Statuses above are at submission time; queued orders are not confirmed fills.
 
+2026-12-13 05:40:51.917488+00:00: weekly momentum rebalance (SKIPPED)
+Sunday/weekday market holiday in New York; no orders submitted.
+
